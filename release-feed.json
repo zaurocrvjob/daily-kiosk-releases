@@ -1,0 +1,21 @@
+{
+  "schema": 2,
+  "channel": "stable",
+  "latest": "0.4.1",
+  "repository": "zaurocrvjob/daily-kiosk-releases",
+  "channels": {
+    "stable": { "latest": "0.4.1", "ref": "v0.4.1", "track_commit": false }
+  },
+  "releases": [
+    {
+      "version": "0.4.1",
+      "versionCode": 2,
+      "date": "2026-12-01",
+      "title": "Дневник на нескольких устройствах",
+      "summary": "Компактная установка, отдельная загрузка справочников и добровольный обмен зашифрованными записями.",
+      "apk": "Daily-Kiosk-0.4.1.apk",
+      "bytes": 30001127,
+      "sha256": "c25e5f85f497be066e64a4930218f5b69749946af6a6a77f7ee435a98c553189"
+    }
+  ]
+}
