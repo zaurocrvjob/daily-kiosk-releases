@@ -1,12 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.1",
+  "latest": "0.4.2",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
-    "stable": { "latest": "0.4.1", "ref": "v0.4.1", "track_commit": false }
+    "stable": {
+      "latest": "0.4.2",
+      "ref": "v0.4.2",
+      "track_commit": false
+    }
   },
   "releases": [
+    {
+      "version": "0.4.2",
+      "versionCode": 3,
+      "date": "2026-12-01",
+      "title": "Блюдо под диктовку и сводка дня",
+      "summary": "Проверка состава, порции и КБЖУ перед записью. Питание и движение собраны в одной сводке. Для сетевого расчёта требуется доступный сервер Daily Kiosk.",
+      "apk": "Daily-Kiosk-0.4.2.apk",
+      "bytes": 30038499,
+      "sha256": "12361d5895c0908c3ec4d42edd0c46230093b3672db612bd8e582d48e560ff07"
+    },
     {
       "version": "0.4.1",
       "versionCode": 2,
