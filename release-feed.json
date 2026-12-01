@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.2",
+  "latest": "0.4.3",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.2",
-      "ref": "v0.4.2",
+      "latest": "0.4.3",
+      "ref": "v0.4.3",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.3",
+      "versionCode": 4,
+      "date": "2026-12-01",
+      "title": "Код для подключения второго устройства",
+      "summary": "Код дневника целиком виден в поле и выделяется одним касанием. При переносе на другое устройство ввод по-прежнему защищён.",
+      "apk": "Daily-Kiosk-0.4.3.apk",
+      "bytes": 30038499,
+      "sha256": "399d6f2b5b2ad886eecf7447cea5e2fc3f5fdea6e1a924b7f26613bbd8f8e8c7"
+    },
     {
       "version": "0.4.2",
       "versionCode": 3,
