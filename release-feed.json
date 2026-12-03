@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.3",
+  "latest": "0.4.4",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.3",
-      "ref": "v0.4.3",
+      "latest": "0.4.4",
+      "ref": "v0.4.4",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.4",
+      "versionCode": 5,
+      "date": "2026-12-03",
+      "title": "Дневальный · добавление пропущенных дней",
+      "summary": "В «Истории» можно добавить из копии только отсутствующие даты. Прежние дни, профиль и настройки сохранятся.",
+      "apk": "Daily-Kiosk-0.4.4.apk",
+      "bytes": 30358099,
+      "sha256": "d5b464a54d039bfa155778c49ad2c5ad4d04382d9473388e37e005fa365e815b"
+    },
     {
       "version": "0.4.3",
       "versionCode": 4,
