@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.11",
+  "latest": "0.4.12",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.11",
-      "ref": "v0.4.11",
+      "latest": "0.4.12",
+      "ref": "v0.4.12",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.12",
+      "versionCode": 13,
+      "date": "2026-12-04",
+      "title": "Дневальный · время занятий и обмен между устройствами",
+      "summary": "Время прогулок и тренировок можно указывать и исправлять, в том числе после полуночи. Зашифрованный дневник получил резервное соединение и проверку обмена между устройствами.",
+      "apk": "Daily-Kiosk-0.4.12.apk",
+      "bytes": 30378657,
+      "sha256": "08080864cff9049858f6382f78425e89f71f3d32b200d0ae5ec87844a33ee202"
+    },
     {
       "version": "0.4.11",
       "versionCode": 12,
