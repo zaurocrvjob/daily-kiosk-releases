@@ -37,3 +37,15 @@
 Начиная с версии 0.4.9 при добавлении блюда в дневник можно выбрать всё блюдо, половину или указать процент. Например, если съели четверть, укажите 25 %.
 
 Для расчёта в граммах взвесьте готовое блюдо без посуды и свою порцию. Если всё блюдо весит 800 г, а вы съели 200 г, в дневник попадёт четверть калорий, белков, жиров и углеводов блюда.
+
+## Музыка в версии 0.4.13
+
+**Kevin MacLeod (incompetech.com)** · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+[Wah Game Loop](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100837) · [Delay Rock](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100262) © 2005 · [Neolith](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100140) · [Pump](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200012)
+
+**WebSpread OS (WSOS Live Studio)** · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [Каталог издателя](https://wsos.app/media/music/LICENSES.json)
+
+[Grit and Gravel](https://wsos.app/music/grit-and-gravel) · [Brass Knuckle Breaks](https://wsos.app/music/brass-knuckle-breaks) · [Hard Knock Hallway](https://wsos.app/music/hard-knock-hallway) · [Obsidian Steps](https://wsos.app/music/obsidian-steps) · [Satin Elevator](https://wsos.app/music/satin-elevator) · [Log Drum Heartbeat](https://wsos.app/music/log-drum-heartbeat) · [Stadium Spark](https://wsos.app/music/stadium-spark) · [Thunderhead Parade](https://wsos.app/music/thunderhead-parade) · [Northern Relay](https://wsos.app/music/northern-relay)
+
+Аудиофайлы сохранены целиком. Во время тренировки музыка повторяется, громкость меняется. На коротких треках плеер может сглаживать стык. Чтобы открыть источник и лицензию в приложении, выберите трек и снова нажмите на его название.

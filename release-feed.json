@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.12",
+  "latest": "0.4.13",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.12",
-      "ref": "v0.4.12",
+      "latest": "0.4.13",
+      "ref": "v0.4.13",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.13",
+      "versionCode": 14,
+      "date": "2026-12-04",
+      "title": "Дневальный · автоматический обмен записями",
+      "summary": "Облачный дневник сверяет записи через выбранный интервал, пока приложение открыто. Исправлена задержка обмена после сетевых ошибок.",
+      "apk": "Daily-Kiosk-0.4.13.apk",
+      "bytes": 30378657,
+      "sha256": "72d0069e8eaca8269e10dbb389164d138fe07644f8058fb9b46874e1548a178b"
+    },
     {
       "version": "0.4.12",
       "versionCode": 13,
