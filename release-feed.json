@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.4",
+  "latest": "0.4.5",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.4",
-      "ref": "v0.4.4",
+      "latest": "0.4.5",
+      "ref": "v0.4.5",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.5",
+      "versionCode": 6,
+      "date": "2026-12-03",
+      "title": "Дневальный · подключение на первом экране",
+      "summary": "На первом экране можно подключить свой дневник по коду или проверить обновления приложения. Создавать новый профиль не нужно.",
+      "apk": "Daily-Kiosk-0.4.5.apk",
+      "bytes": 30358099,
+      "sha256": "3c318930c40629f2aa5e862cf1b2cd57fe3b6b1bfed090c934846ad10447e83f"
+    },
     {
       "version": "0.4.4",
       "versionCode": 5,
