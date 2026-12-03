@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.5",
+  "latest": "0.4.6",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.5",
-      "ref": "v0.4.5",
+      "latest": "0.4.6",
+      "ref": "v0.4.6",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.6",
+      "versionCode": 7,
+      "date": "2026-12-03",
+      "title": "Дневальный · проверка обновлений через GitHub",
+      "summary": "При сбое связи с основным сервером приложение проверяет обновления на GitHub. Если прежняя версия не видит обновление, скачайте APK из выпуска и установите поверх прежней версии.",
+      "apk": "Daily-Kiosk-0.4.6.apk",
+      "bytes": 30358099,
+      "sha256": "7e77a2751b8b62bfd01ae45f4e81fb135a5561d1060d1008956fa107cf64442e"
+    },
     {
       "version": "0.4.5",
       "versionCode": 6,
