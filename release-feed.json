@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.7",
+  "latest": "0.4.8",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.7",
-      "ref": "v0.4.7",
+      "latest": "0.4.8",
+      "ref": "v0.4.8",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.8",
+      "versionCode": 9,
+      "date": "2026-12-03",
+      "title": "Дневальный · добавление ингредиентов без лишней прокрутки",
+      "summary": "В редакторе блюда основные кнопки остаются на экране. «Назад» в Android закрывает поиск и возвращает к выбранным ингредиентам и порциям.",
+      "apk": "Daily-Kiosk-0.4.8.apk",
+      "bytes": 30366369,
+      "sha256": "437870e24f8606a6de333b6af143919c18a9d40e6f7b45f62d69a7e22e8492d8"
+    },
     {
       "version": "0.4.7",
       "versionCode": 8,
