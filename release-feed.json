@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.8",
+  "latest": "0.4.9",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.8",
-      "ref": "v0.4.8",
+      "latest": "0.4.9",
+      "ref": "v0.4.9",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.9",
+      "versionCode": 10,
+      "date": "2026-12-03",
+      "title": "Дневальный · порции блюд и музыка для тренировок",
+      "summary": "В дневник можно записать всё блюдо, половину или свою порцию в процентах или граммах. Короткие встроенные треки во время тренировки плавно повторяются.",
+      "apk": "Daily-Kiosk-0.4.9.apk",
+      "bytes": 30370465,
+      "sha256": "eb4ef2df87e3a4158697607ecc6890b713572a50d4bbcce2d4102590bff0d559"
+    },
     {
       "version": "0.4.8",
       "versionCode": 9,
