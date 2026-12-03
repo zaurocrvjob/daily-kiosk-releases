@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.6",
+  "latest": "0.4.7",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.6",
-      "ref": "v0.4.6",
+      "latest": "0.4.7",
+      "ref": "v0.4.7",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.7",
+      "versionCode": 8,
+      "date": "2026-12-03",
+      "title": "Дневальный · продукты и подсказка при подключении",
+      "summary": "В каталоге появились новые продукты и исправлены иллюстрации консервов. Если код сохранён, но дневник ещё не загрузился, приложение подскажет, как повторить синхронизацию.",
+      "apk": "Daily-Kiosk-0.4.7.apk",
+      "bytes": 30366369,
+      "sha256": "00b53d2f72ff5ec063c0c7cf4e5a5dab343de5d0b4900e3881b26a0bba60642e"
+    },
     {
       "version": "0.4.6",
       "versionCode": 7,
