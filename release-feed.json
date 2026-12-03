@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.10",
+  "latest": "0.4.11",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.10",
-      "ref": "v0.4.10",
+      "latest": "0.4.11",
+      "ref": "v0.4.11",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.11",
+      "versionCode": 12,
+      "date": "2026-12-03",
+      "title": "Дневальный · еда, активность и баланс дня",
+      "summary": "На экране «Сегодня» можно отдельно записать еду и активность, а в балансе сравнить итог с планом. В меню появились пояснения, на заставке — время до ближайшего дела и совет дня.",
+      "apk": "Daily-Kiosk-0.4.11.apk",
+      "bytes": 30374561,
+      "sha256": "afa5b2c77046625ca997f7bfc1832ea3d2c9bf61f7f07c53dcfec4ed18371b54"
+    },
     {
       "version": "0.4.10",
       "versionCode": 11,
