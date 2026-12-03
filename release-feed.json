@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.9",
+  "latest": "0.4.10",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.9",
-      "ref": "v0.4.9",
+      "latest": "0.4.10",
+      "ref": "v0.4.10",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.10",
+      "versionCode": 11,
+      "date": "2026-12-03",
+      "title": "Дневальный · сигналы и кнопки тренировки",
+      "summary": "Во время тренировки кнопки управления остаются на экране. Исправлен звуковой отсчёт перед сменой этапа.",
+      "apk": "Daily-Kiosk-0.4.10.apk",
+      "bytes": 30370465,
+      "sha256": "fb9ca69451e7e8909ad6f1b6843e1604605406943c6e74bcc4a69be488b403a7"
+    },
     {
       "version": "0.4.9",
       "versionCode": 10,
