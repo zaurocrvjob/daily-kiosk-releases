@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.13",
+  "latest": "0.4.14",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.13",
-      "ref": "v0.4.13",
+      "latest": "0.4.14",
+      "ref": "v0.4.14",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.14",
+      "versionCode": 15,
+      "date": "2026-12-04",
+      "title": "Дневальный · сверка записей и привычные порции",
+      "summary": "Приложение показывает различия между устройством и облаком, прежде чем сохранить спорную правку. В списке еды и напитков легче найти свою обычную порцию.",
+      "apk": "Daily-Kiosk-0.4.14.apk",
+      "bytes": 30382753,
+      "sha256": "0d5d0bef59efdc2b03c3b3b1a5a1973e4448592c16570761b62b4de1e41c546d"
+    },
     {
       "version": "0.4.13",
       "versionCode": 14,
