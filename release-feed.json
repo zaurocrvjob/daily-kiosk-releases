@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.14",
+  "latest": "0.4.15",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.14",
-      "ref": "v0.4.14",
+      "latest": "0.4.15",
+      "ref": "v0.4.15",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.15",
+      "versionCode": 16,
+      "date": "2026-12-07",
+      "title": "Дневальный · тренер в «Сегодня» и покупки к блюду",
+      "summary": "План учитывает три прошлых режима, сегодняшние записи и запасы. Для блюда видны рецепт, упаковки и магазины. Для прогулки можно уточнить время, шаги и расстояние.",
+      "apk": "Daily-Kiosk-0.4.15.apk",
+      "bytes": 30395041,
+      "sha256": "32c3d2a5c3ba4ca8f0d2fa4675520a8ae7b1b54694a5c3ae02de2d1f270bb660"
+    },
     {
       "version": "0.4.14",
       "versionCode": 15,
