@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.16",
+  "latest": "0.4.17",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.16",
-      "ref": "v0.4.16",
+      "latest": "0.4.17",
+      "ref": "v0.4.17",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.17",
+      "versionCode": 18,
+      "date": "2026-12-07",
+      "title": "Дневальный · план после пробуждения",
+      "summary": "После пробуждения «Сегодня» показывает ближайший приём пищи. Записанная точная порция учитывается в расписании. Прогулку или тренировку можно сохранить при открытой клавиатуре.",
+      "apk": "Daily-Kiosk-0.4.17.apk",
+      "bytes": 30419617,
+      "sha256": "c17bc530f6cc37a2deabace32156f1392275458d37957cb35eccefa754541642"
+    },
     {
       "version": "0.4.16",
       "versionCode": 17,
