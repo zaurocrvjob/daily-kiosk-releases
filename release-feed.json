@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.17",
+  "latest": "0.4.18",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.17",
-      "ref": "v0.4.17",
+      "latest": "0.4.18",
+      "ref": "v0.4.18",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.18",
+      "versionCode": 19,
+      "date": "2026-12-07",
+      "title": "Дневальный · списки покупок и свои блюда",
+      "summary": "В каждой из четырёх сетей можно собрать свой список покупок. Домашнее блюдо можно записать по ингредиентам и своей доле, а для готовой еды выбрать карточку упаковки.",
+      "apk": "Daily-Kiosk-0.4.18.apk",
+      "bytes": 30436002,
+      "sha256": "b207911865ac0d4754370020073594e12ef9684404cad09138a931f8f3b90025"
+    },
     {
       "version": "0.4.17",
       "versionCode": 18,
