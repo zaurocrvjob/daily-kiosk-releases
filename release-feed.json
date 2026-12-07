@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.15",
+  "latest": "0.4.16",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.15",
-      "ref": "v0.4.15",
+      "latest": "0.4.16",
+      "ref": "v0.4.16",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.16",
+      "versionCode": 17,
+      "date": "2026-12-07",
+      "title": "Дневальный · меню и закупка на неделю",
+      "summary": "Меню учитывает размер семьи, бюджет, вкусы и кухонную технику. Закупка объединяет упаковки в Пятёрочке или Магните, а для ограничений по аллергии можно сверить маркировку каждого продукта.",
+      "apk": "Daily-Kiosk-0.4.16.apk",
+      "bytes": 30419617,
+      "sha256": "fa278f04969a51b91e6e114e7fd92e911fdd82a6312c2c0bdebd55d4674e7cfe"
+    },
     {
       "version": "0.4.15",
       "versionCode": 16,
