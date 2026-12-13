@@ -1,16 +1,26 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.4.18",
+  "latest": "0.4.82",
   "repository": "zaurocrvjob/daily-kiosk-releases",
   "channels": {
     "stable": {
-      "latest": "0.4.18",
-      "ref": "v0.4.18",
+      "latest": "0.4.82",
+      "ref": "v0.4.82",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.4.82",
+      "versionCode": 83,
+      "date": "2026-12-13",
+      "title": "Дневальный · быстрый ввод еды и напитков",
+      "summary": "Привычный кофе записывается двумя касаниями. Общий поиск находит блюда и продукты. У ручной записи дата, время и порция видны над клавиатурой.",
+      "apk": "Daily-Kiosk-0.4.82.apk",
+      "bytes": 33639234,
+      "sha256": "28f6d112e3d7a757c39a524d90603b41388ff253e968be4beb59f63ee88c6b16"
+    },
     {
       "version": "0.4.18",
       "versionCode": 19,
